@@ -1,4 +1,4 @@
 The narrative behind the game proposal:
 Rook is a scavenger that goes to forbidden areas to get Old World antiques to sell for profit. Rook uses his older brother, Bishop’s, boat to sail to these forbidden islands for these treasures. The waters outside of the Republic are restricted due to the unknown and dangerous sea creatures that can reside there. Any persons that break this law are exiled to one of the islands beyond the borders. 
-Bishop’s ship, piloted by Rook, was sighted by the Republic’s naval forces. They investigated the vessel, found it to be Bishop’s, and arrested him. There was a trial shortly after, and Bishop confessed to save his brother from getting exiled. Bishop was later exiled to the island of Australia.
+Bishop’s ship, piloted by Rook, was sighted by the Republic’s naval forces. They investigated the vessel, found it to be Bishop’s, and arrested him. There was a trial shortly after, and Bishop confessed to save his brother from getting exiled. Bishop was later exiled to the island of Malum.
 Rook is now on a mission to save his brother from the monster-infested island and travel to a new land to make a new life for themselves.
