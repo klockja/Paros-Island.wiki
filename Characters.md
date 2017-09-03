@@ -6,4 +6,4 @@ Rook is the protagonist of the game, he is a scavenger that goes to islands in T
 
 Bishop is the older brother of Rook, he lends his boat to Rook without question of what he does with it.
 
-<a href="https://ibb.co/jzzc8a"><img src="https://preview.ibb.co/bWSm1v/bishop.jpg" alt="bishop" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>lightshot</a><br />
+<a href="https://ibb.co/jzzc8a"><img src="https://preview.ibb.co/bWSm1v/bishop.jpg" alt="bishop" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
