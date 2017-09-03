@@ -1,1 +1,1 @@
-The nation of united islands that Rook and Bishop are from
+The nation of united islands that Rook and [Bishop](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator) are from
