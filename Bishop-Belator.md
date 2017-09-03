@@ -1,1 +1,1 @@
-Brother of Rook Belator
+Bishop is the older brother of Rook, he lends his boat to Rook without question of what he does with it.
