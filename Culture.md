@@ -1,0 +1,1 @@
+The major cultures that define and influence society
