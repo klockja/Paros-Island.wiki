@@ -1,12 +1,12 @@
 The major cultures that define and influence society
 
-Culture resemble 1900 Europe.
+Culture resembles early 1900's Europe, specifically Venetian, English, and Irish.
 
-Ships and boats are the main form of transportation.
+Sailing and fishing is a big part of their culture.
 
-Gasoline, natural gas, coal, and steam powered engines are used for various things, such as motors, factory machines, stoves.
+Gasoline, natural gas, coal, and steam powered engines are used for various things, such as motors, factory machines, stoves, etc.
 
-Fish markets are where people buy and sell food by the harbor.
+Fish is the main source of food for people, but they also eat some fruit and vegetables.
 
 Pubs are the place where friends and family meet to eat and drink.
 
