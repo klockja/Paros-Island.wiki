@@ -1,6 +1,6 @@
 Malum is Latin for Doom. 
 
-The island that [Bishop](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator) is banished to, and Rook goes to save him. Malum is a desolate island that has a lot of monsters on it. 
+The island that [Bishop](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator) is banished to, and [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) goes to save him. Malum is a desolate island that has a lot of monsters on it. 
 
 ![](https://volcano.si.edu/Photos/full/016014.jpg)
 
