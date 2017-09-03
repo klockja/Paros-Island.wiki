@@ -1,1 +1,5 @@
 Modern day takes place on tropical islands with technology of the 19th century
+
+Most people are of the working class, fishermen being the most prominent profession.
+
+People buy and sell goods at the fish markets.
