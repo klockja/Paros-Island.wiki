@@ -1,7 +1,5 @@
 The major cultures that define and influence society
 
-Most people are of the working class, fishermen being the most prominent profession.
-
 Ships and boats are the main form of transportation.
 
 Gasoline, natural gas, coal, and steam powered engines are used for various things, such as motors, factory machines, stoves.
