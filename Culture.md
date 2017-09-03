@@ -1,5 +1,7 @@
 The major cultures that define and influence society
 
+Culture resemble 1900 Europe.
+
 Ships and boats are the main form of transportation.
 
 Gasoline, natural gas, coal, and steam powered engines are used for various things, such as motors, factory machines, stoves.
