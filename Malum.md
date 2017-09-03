@@ -1,0 +1,1 @@
+The island that Bishop is banished to, and Rook goes to save him
