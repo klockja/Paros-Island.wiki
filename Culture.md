@@ -1,5 +1,3 @@
-The major cultures that define and influence society
-
 Culture resembles early 1900's Europe, specifically Venetian/Italian, English, and Irish.
 
 Sailing and fishing is a big part of their culture.
