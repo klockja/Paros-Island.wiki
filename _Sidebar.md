@@ -1,5 +1,12 @@
 # Character
 [Rook Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) <br> [Bishop Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator)
 # New World
-
+[After Submerging (A.S)](https://github.com/matthewvroman/cfa355fa17/wiki/After-Submerging-(A.S)) <br>
+[Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
+[Geography](https://github.com/matthewvroman/cfa355fa17/wiki/Geography) <br>
+[Modern Day](https://github.com/matthewvroman/cfa355fa17/wiki/Modern-Day) <br>
+[Look and Feel](https://github.com/matthewvroman/cfa355fa17/wiki/Look-and-Feel) <br>
+[Navy](https://github.com/matthewvroman/cfa355fa17/wiki/Navy) <br>
+[Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
+[The Forbidden Zones](https://github.com/matthewvroman/cfa355fa17/wiki/The-Forbidden-Zones) 
 # Old World
