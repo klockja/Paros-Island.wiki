@@ -1,6 +1,3 @@
 Character
 
- [[Bishop]]
- [[User:Example/Subpage 1]]
- [[User:Example/Subpage 2|Second subpage]]
- [[User:Example/Subpage 3]]
+ [Bishop Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator)
