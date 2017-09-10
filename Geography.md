@@ -4,6 +4,6 @@ Natural ponds and lakes formed from the melted ice of the mountain peaks. These 
 
 ![](http://www.tropicalbeachgetaways.com/wp-content/gallery/tropical-beaches/Rock_Islands_of_Palau.jpg)
 
-![Image](https://i.pinimg.com/736x/f5/9c/1e/f59c1e76641ea0bd3d2c77ddc7ac48cd--croatian-islands-visit-croatia.jpg)
+![Image](http://wallup.net/wp-content/uploads/2015/12/215154-nature-landscape-mountain-island-Lofoten-Norway-summer-water-748x468.jpg)
 
 ![](http://www.hotelallur.com/images/l2/8.jpg)
