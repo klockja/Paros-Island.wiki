@@ -1,1 +1,0 @@
-The world after [The Submerging](https://github.com/matthewvroman/cfa355fa17/wiki/The-Submerging).
