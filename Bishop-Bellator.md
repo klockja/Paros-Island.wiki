@@ -1,6 +1,6 @@
 Bishop Bellator is the older brother of [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator).
 
-He is 29 years old and lives in the Republic of Unitatis.
+He is 29 years old and lives in the [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis).
 
 Bishop is a kind-hearted man that owns his own fish shop at the fish market. He often gives fish to the poor when he can.
 
