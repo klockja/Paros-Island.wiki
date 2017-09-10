@@ -1,6 +1,6 @@
 Bishop is the older brother of [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator).
 
-Bishop is a hard-working merchant that sells local vegetables.
+Bishop is a hard-working merchant that sells local fish.
 
 He lends his boat to Rook without question of what he does with it.
 
