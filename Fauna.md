@@ -7,8 +7,8 @@ Ibex
 Wolverine
 ![](https://i.ytimg.com/vi/K3_0lie4DbE/hqdefault.jpg)
 
-
+Lynx
 ![](https://1.bp.blogspot.com/-J8ez-zT7jaE/UEnWMVkDZ9I/AAAAAAAABEU/caZfuBzhi_c/s1600/lynx-1-4-5-6-3-2-1-2-3-7-8-9-2.png)
 
-
+Fox
 ![](http://www.urbanvixenclothing.com/wp-content/uploads/2013/04/580773_338028932925087_720328379_n.jpg)
