@@ -1,6 +1,12 @@
-Bishop is the older brother of [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator).
+Bishop Bellator is the older brother of [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator).
+
+He is 29 years old and lives in the Republic of Unitatis.
 
 Bishop is a hard-working merchant that sells local fish.
+
+Although in the face of adversities, like living in poverty, their father leaving the family at an early age, and their mother dying of the Terdim disease when Bishop and Rook were 18 and 12 respectively, Bishop always tries to stay on the bright side of life. 
+
+Since he was 18, Bishop has tried to fill the void of a father figure in the family. Bishop bought a boat on a loan and worked as a fisherman for 7 years after the death of their mother. During his time as a fisherman, he developed relationships with the other fishermen, making many friends and business partners. At the age of 25 he opened his own fish shop at the fish market and now works it full-time, with his suppliers being the other fishermen that he worked with. Business is going well for Bishop, and without the need for a boat, he lends it his younger brother Rook.
 
 He lends his boat to Rook without question of what he does with it.
 
