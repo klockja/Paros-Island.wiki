@@ -1,5 +1,5 @@
 # Technology
-Modern day takes place on tropical islands with technology of the 19th century. <br>
+Modern day takes place on islands with technology of the 19th century. <br>
 Boats are the main form of transportation. <br>
 
 # Occupation
