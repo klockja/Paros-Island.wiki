@@ -8,4 +8,6 @@ Although in the face of adversities, like living in poverty, their father leavin
 
 Since he was 18, Bishop has tried to fill the void of a father figure in the family. Bishop bought a boat on a loan and worked as a fisherman for 7 years after the death of their mother. During his time as a fisherman, he developed relationships with the other fishermen, making many friends and business partners. At the age of 25 he opened his own fish shop at the fish market and now works it full-time, with his suppliers being the other fishermen that he worked with. Business is going well for Bishop, and without the need for a boat, he lends it his younger brother Rook.
 
+Once the Navy found Bishop's boat with antiques from The Old World, B
+
 <a href="https://ibb.co/jzzc8a"><img src="https://preview.ibb.co/bWSm1v/bishop.jpg" alt="bishop" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
