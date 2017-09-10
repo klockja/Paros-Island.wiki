@@ -12,7 +12,7 @@
 [Fauna](https://github.com/matthewvroman/cfa355fa17/wiki/Fauna) <br>
 [Flora](https://github.com/matthewvroman/cfa355fa17/wiki/Flora) <br>
 [Modern Day](https://github.com/matthewvroman/cfa355fa17/wiki/Modern-Day) <br>
-[Technology and Energy](https://github.com/matthewvroman/cfa355fa17/wiki/Energy) <br>
+[Technology and Energy](https://github.com/matthewvroman/cfa355fa17/wiki/Technology-and-Energy) <br>
 [Navy](https://github.com/matthewvroman/cfa355fa17/wiki/Navy) <br>
 [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
 [The Forbidden Zones](https://github.com/matthewvroman/cfa355fa17/wiki/The-Forbidden-Zones) <br>
