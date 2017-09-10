@@ -6,10 +6,12 @@
 [History](https://github.com/matthewvroman/cfa355fa17/wiki/History)
 # New World
 [After Submerging (A.S)](https://github.com/matthewvroman/cfa355fa17/wiki/After-Submerging-(A.S)) <br>
-[Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
 [Geography](https://github.com/matthewvroman/cfa355fa17/wiki/Geography) <br>
-[Modern Day](https://github.com/matthewvroman/cfa355fa17/wiki/Modern-Day) <br>
+[Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
 [Look and Feel](https://github.com/matthewvroman/cfa355fa17/wiki/Look-and-Feel) <br>
+[Modern Day](https://github.com/matthewvroman/cfa355fa17/wiki/Modern-Day) <br>
+[Technology](https://github.com/matthewvroman/cfa355fa17/wiki/Technology) <br>
+[Energy](https://github.com/matthewvroman/cfa355fa17/wiki/Energy) <br>
 [Navy](https://github.com/matthewvroman/cfa355fa17/wiki/Navy) <br>
 [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
 [The Forbidden Zones](https://github.com/matthewvroman/cfa355fa17/wiki/The-Forbidden-Zones) <br>
