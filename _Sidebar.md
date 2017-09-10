@@ -1,5 +1,7 @@
 # Character
 [Rook Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) <br> [Bishop Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator)
+# Game Story
+[Game Story](https://github.com/matthewvroman/cfa355fa17/wiki/Game-Story)
 # History
 [History](https://github.com/matthewvroman/cfa355fa17/wiki/History)
 # New World
