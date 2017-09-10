@@ -1,3 +1,8 @@
+The Fauna of the archipelagos resembles that of the Alps. Examples of the various animals include (but are not limited to):
+
+Cow, Sheep, Ibex, Marmot, Bear, Wolf, Lynx, Beaver, Deer, Stag, Fox, Wolverine, Golden Eagle, and Bearded Vulture. 
+
+
 Marmot
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3b/Marmot-edit1.jpg)
 
