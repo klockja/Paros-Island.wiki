@@ -5,6 +5,8 @@ Boats are the main form of transportation. <br>
 # Occupation
 Most people are of the working class, fishermen being the most prominent profession. <br>
 
+![](http://sciencenordic.com/sites/default/files/imagecache/620x/produktbilde_fisketorget_-01193h_l.jpg)
+
 # Way of Live
 People buy and sell goods at the fish markets.
 People live in small houses with multiple floors, often sharing buildings with other families.
@@ -13,8 +15,6 @@ People live in small houses with multiple floors, often sharing buildings with o
 ![](http://monovisions.com/wp-content/uploads/2017/03/vintage-edwardian-markets-in-the-1900s-11.jpg)
 
 ![An average house](http://ecrp.uiuc.edu/figures/v2n1-bhavnagri/4.jpg)
-
-![](http://sciencenordic.com/sites/default/files/imagecache/620x/produktbilde_fisketorget_-01193h_l.jpg)
 
 ![](http://www.thisisredcar.co.uk/wp-content/uploads/1970/01/fishing-boat-1900.jpg)
 
