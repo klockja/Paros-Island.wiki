@@ -1,4 +1,4 @@
-{{Page tabs
+Character
  | NOTOC = true
  | [[User:Example]]
  | [[User:Example/Subpage 1]]
