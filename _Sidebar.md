@@ -1,5 +1,7 @@
 # Character
 [Rook Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) <br> [Bishop Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator)
+# History
+[History](https://github.com/matthewvroman/cfa355fa17/wiki/History)
 # New World
 [After Submerging (A.S)](https://github.com/matthewvroman/cfa355fa17/wiki/After-Submerging-(A.S)) <br>
 [Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
@@ -10,3 +12,6 @@
 [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
 [The Forbidden Zones](https://github.com/matthewvroman/cfa355fa17/wiki/The-Forbidden-Zones) 
 # Old World
+[Industrial Revolution](https://github.com/matthewvroman/cfa355fa17/wiki/Industrial-Revolution)
+[The Submerging](https://github.com/matthewvroman/cfa355fa17/wiki/The-Submerging) <br>
+[Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) <br>
