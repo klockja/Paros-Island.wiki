@@ -9,6 +9,8 @@
 [Geography](https://github.com/matthewvroman/cfa355fa17/wiki/Geography) <br>
 [Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
 [Look and Feel](https://github.com/matthewvroman/cfa355fa17/wiki/Look-and-Feel) <br>
+[Fauna](https://github.com/matthewvroman/cfa355fa17/wiki/Fauna) <br>
+[Flora](https://github.com/matthewvroman/cfa355fa17/wiki/Flora)
 [Modern Day](https://github.com/matthewvroman/cfa355fa17/wiki/Modern-Day) <br>
 [Technology](https://github.com/matthewvroman/cfa355fa17/wiki/Technology) <br>
 [Energy](https://github.com/matthewvroman/cfa355fa17/wiki/Energy) <br>
