@@ -1,1 +1,1 @@
-The time period meaning after the Awakening
+The date system that was created by the I.C.G. A.A stand for After Awakening meaning the time after the event of Awakening
