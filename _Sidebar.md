@@ -16,7 +16,6 @@
 [Pirates](https://github.com/matthewvroman/cfa355fa17/wiki/Pirates) <br>
 [I.C.G](https://github.com/matthewvroman/cfa355fa17/wiki/International-Coalition-of-Governments-(I.C.G)) <br>
 [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
-[The Forbidden Zones](https://github.com/matthewvroman/cfa355fa17/wiki/The-Forbidden-Zones) <br>
 [Malum](https://github.com/matthewvroman/cfa355fa17/wiki/Malum)
 # Old World
 [The Awakening](https://github.com/matthewvroman/cfa355fa17/wiki/The-Awakening) <br>
