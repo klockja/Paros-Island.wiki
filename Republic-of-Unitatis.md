@@ -2,4 +2,4 @@ Latin for Unity.
 
 The nation of united islands that [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) and [Bishop](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator) are from.
 
-The Republic of Unitatis was founded 10 years after [The Submerging](https://github.com/matthewvroman/cfa355fa17/wiki/The-Submerging). It was created by the surviving Naval officers. While the Republic was name Unitatis which stand for unity the reality is far from it. The survivors become labor for the navy. They built the wall around the entire island made of stone and wood to keep the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) from getting inland and reaping havoc on the townsfolk. Many of the survivors died in the process either by overwork or getting shoot by the navy as they try to escape. They are ruled by a council which were elected by member of the Navy officers. 
+The Republic of Unitatis was from by the 38 nations in the world at the time in order to combat the threat of the Unke.
