@@ -5,7 +5,7 @@
 # History
 [History](https://github.com/matthewvroman/cfa355fa17/wiki/History)
 # New World
-[After Submerging (A.S)](https://github.com/matthewvroman/cfa355fa17/wiki/After-Submerging-(A.S)) <br>
+[After Awakening (A.A)](https://github.com/matthewvroman/cfa355fa17/wiki/After-Awakening-(A.A)) <br>
 [Geography](https://github.com/matthewvroman/cfa355fa17/wiki/Geography) <br>
 [Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
 [Look and Feel](https://github.com/matthewvroman/cfa355fa17/wiki/Look-and-Feel) <br>
