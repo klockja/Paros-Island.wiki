@@ -1,5 +1,7 @@
 Malum is Latin for Doom. 
 
+Malum used to be part of the Republic of Unitatis but was lost to the Unke during the First Invasion.
+
 The island that [Bishop](https://github.com/matthewvroman/cfa355fa17/wiki/Bishop-Bellator) is banished to, and [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) goes to save him. Malum is a desolate island that has a lot of monsters call the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) on it. Malum is also the breeding place for many of the Unke's. As a result there is often a large number of Unke on the island.
 
 ![](https://volcano.si.edu/Photos/full/016014.jpg)
