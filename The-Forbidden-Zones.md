@@ -1,1 +1,0 @@
-Areas beyond the [Republic](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) border. 
