@@ -18,6 +18,5 @@
 [The Forbidden Zones](https://github.com/matthewvroman/cfa355fa17/wiki/The-Forbidden-Zones) <br>
 [Malum](https://github.com/matthewvroman/cfa355fa17/wiki/Malum)
 # Old World
-[Industrial Revolution](https://github.com/matthewvroman/cfa355fa17/wiki/Industrial-Revolution) <br>
 [The Awakening](https://github.com/matthewvroman/cfa355fa17/wiki/The-Awakening) <br>
-[Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) 
+[Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) <br>
