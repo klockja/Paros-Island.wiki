@@ -6,4 +6,11 @@ The color tones of the world are dark blue, rust orange, sand, grey, and dark gr
 
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/drotgv/clothes.jpg" alt="clothes" border="0"></a>
 
+Commoner clothing
+
 ![](http://www.estherlederberg.com/EImages/Extracurricular/Coal/scan0043%20women%20brick%20workers%201905.jpg)
+
+Wealthy clothing
+
+![](https://i.pinimg.com/474x/6c/6a/d5/6c6ad5b7f5de54c8affd271b28ca5c35.jpg)
+![](https://publishistory.files.wordpress.com/2013/09/468959691_1bee88b5ac_o.jpg)
