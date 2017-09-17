@@ -12,10 +12,10 @@
 # The World
 [A.A , B.A](https://github.com/matthewvroman/cfa355fa17/wiki/A.A-,-B.A) <br>
 [Geography](https://github.com/matthewvroman/cfa355fa17/wiki/Geography) <br>
-[Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
-[Look and Feel](https://github.com/matthewvroman/cfa355fa17/wiki/Look-and-Feel) <br>
 [Fauna](https://github.com/matthewvroman/cfa355fa17/wiki/Fauna) <br>
 [Flora](https://github.com/matthewvroman/cfa355fa17/wiki/Flora) <br>
+[Culture](https://github.com/matthewvroman/cfa355fa17/wiki/Culture) <br>
+[Look and Feel](https://github.com/matthewvroman/cfa355fa17/wiki/Look-and-Feel) <br>
 [Modern Day](https://github.com/matthewvroman/cfa355fa17/wiki/Modern-Day) <br>
 [Technology and Energy](https://github.com/matthewvroman/cfa355fa17/wiki/Technology-and-Energy) <br>
 [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) <br>
