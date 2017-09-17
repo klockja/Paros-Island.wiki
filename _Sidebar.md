@@ -18,13 +18,16 @@
 [Modern Day](https://github.com/matthewvroman/cfa355fa17/wiki/Modern-Day) <br>
 [Technology and Energy](https://github.com/matthewvroman/cfa355fa17/wiki/Technology-and-Energy) <br>
 
+# Nations
+[Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
+[Jushima](https://github.com/matthewvroman/cfa355fa17/wiki/Jushima) <br>
+
 # Terminology
 [A.A , B.A](https://github.com/matthewvroman/cfa355fa17/wiki/A.A-,-B.A) <br>
 [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) <br>
 [TESO](https://github.com/matthewvroman/cfa355fa17/wiki/TESO) <br>
 [Mare-Eques](https://github.com/matthewvroman/cfa355fa17/wiki/Mare-Eques) <br>
 [ICG](https://github.com/matthewvroman/cfa355fa17/wiki/International-Coalition-of-Governments-(ICG)) <br>
-[Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
 [Malum](https://github.com/matthewvroman/cfa355fa17/wiki/Malum) <br>
 
 # Events
