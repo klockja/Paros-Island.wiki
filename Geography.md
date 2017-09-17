@@ -6,6 +6,4 @@ It's climate is colder, getting snowfall in the winters. During the summer, the 
 
 ![](http://www.tropicalbeachgetaways.com/wp-content/gallery/tropical-beaches/Rock_Islands_of_Palau.jpg)
 
-![Image](http://wallup.net/wp-content/uploads/2015/12/215154-nature-landscape-mountain-island-Lofoten-Norway-summer-water-748x468.jpg)
-
 ![](http://www.hotelallur.com/images/l2/8.jpg)
