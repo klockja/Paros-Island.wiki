@@ -1,4 +1,4 @@
-Rook Bellator is a 23 year old special operative in the ICG on a mission to destroy the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) nest near his home island in the Republic of Unitatis.
+Rook Bellator is a 23 year old special operative in the ICG on a mission to destroy the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) nest near his home island in the [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis).
 
 Rook was born 112 A.A. on the island of Pala in the Republic of Unitatis. His father died fighting the Unke in 118 A.A.. Rook's family was very close to the Tenetelle family, their neighbors, who they often shared food with. Memora Tenetelle was Rook's childhood friend, who also lost her father to the Unke. They often played with each other and were companions until they went their separate ways.
 
