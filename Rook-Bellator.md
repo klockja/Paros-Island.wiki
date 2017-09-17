@@ -6,7 +6,7 @@ When Rook was 7 years old and being chased by some older bullies, he took refuge
 
 When Rook became 17 years old, he joined the armed forces of the I.C.G., while his childhood friend Memora became a scientist to study the Unke.
 
-While Rook trained and fought in the armed forces, the I.C.G. saw that he was a very talented soldier. In the year 133 A.A. I.C.G. selected Rook to become a T.E.S.O., a Tactical Elimination Special Operatives. Rook went on many missions as part of T.E.S.O., saving lives from Unke assaults, defending towns and cities, etc.
+While Rook trained and fought in the armed forces, the I.C.G. saw that he was a very talented soldier. In the year 133 A.A. the I.C.G. selected Rook to become a T.E.S.O., a Tactical Elimination Special Operatives. Rook went on many missions as part of T.E.S.O., saving lives from Unke assaults, defending towns and cities, etc.
 
 One day Memora and her team presented their Unke research to the armed forces of the I.C.G., theorizing that they are ancient creatures that have been awoken and are now taking their back their breeding grounds. The island of Malum is also theorized to be one of these breeding grounds and it is advised to find the nest and destroy it.
 
