@@ -1,6 +1,6 @@
 Malum is Latin for Doom. 
 
-Malum used to be part of the Republic of Unitatis but was lost to the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) during the First Invasion. It was a city island that used to be called Somnium, but was renamed to Malum after the Unke destroyed it and make it a island of ruins. Malum has become a breeding ground for the Unke.
+Malum used to be part of the Republic of Unitatis but was lost to the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) during the [First Invasion](https://github.com/matthewvroman/cfa355fa17/wiki/The-First-Invasion). It was a city island that used to be called Somnium, but was renamed to Malum after the Unke destroyed it and make it a island of ruins. Malum has become a breeding ground for the Unke.
 
 ![](https://volcano.si.edu/Photos/full/016014.jpg)
 
