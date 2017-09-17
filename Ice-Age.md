@@ -1,1 +1,1 @@
-The last Ice Age started around 2 million years ago and lasted for around 50 thousand years. 
+The last Ice Age started around 2 million years ago and lasted for around 50,000 years. 
