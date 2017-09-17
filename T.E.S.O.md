@@ -1,1 +1,0 @@
-Tactical Elimination Special Operative (T.E.S.O)  
