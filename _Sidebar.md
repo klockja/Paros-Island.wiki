@@ -21,7 +21,7 @@
 
 [Technology and Energy](https://github.com/matthewvroman/cfa355fa17/wiki/Technology-and-Energy) <br>
 
-[Pirates](https://github.com/matthewvroman/cfa355fa17/wiki/Pirates) <br>
+[Crosair](https://github.com/matthewvroman/cfa355fa17/wiki/Crosair) <br>
 
 [I.C.G](https://github.com/matthewvroman/cfa355fa17/wiki/International-Coalition-of-Governments-(I.C.G)) <br>
 
