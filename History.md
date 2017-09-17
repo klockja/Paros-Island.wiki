@@ -7,4 +7,4 @@ Major events that has led the world to its current point:
 * The Awakening was when a massive underwater volcano erupted causing an earthquake, awakening ancient sea creatures known as the Unke.
 * The First sighting of the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) appears 10 days after the Awakening.
 * [The First Invasion](https://github.com/matthewvroman/cfa355fa17/wiki/The-First-Invasion) of Unke happened 3 months after the first sighting of the Unke.
-* [The International Coalition of Governments](https://github.com/matthewvroman/cfa355fa17/wiki/International-Coalition-of-Governments-(I.C.G)) was formed 1 month after the First Invasion.
+* [The International Coalition of Governments](https://github.com/matthewvroman/cfa355fa17/wiki/International-Coalition-of-Governments-(ICG)) was formed 1 month after the First Invasion.
