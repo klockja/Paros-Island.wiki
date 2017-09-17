@@ -8,5 +8,4 @@ Before [The Awakening](https://github.com/matthewvroman/cfa355fa17/wiki/The-Awak
 
 
 ![](https://i.pinimg.com/736x/d9/9a/e3/d99ae3ec2745ffa9d4fd6ea447155595--uss-oklahoma-naval-history.jpg)
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjakeaprK3WAhUE6WMKHbkUBdEQjRwIBw&url=http%3A%2F%2Fwww.game-art-hq.com%2Fmitsurugi-official-render-from-soul-calibur-iii%2F&psig=AFQjCNFNeiyF8G8g4m1YoYKM1wbmf1FUJw&ust=1505775254089415)
-
+![](http://www.game-art-hq.com/wp-content/uploads/2011/09/Soul-Calibur-III-Game-Character-Official-Artwork-Render-Mitsurugi-2.jpg)
