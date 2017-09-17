@@ -1,4 +1,4 @@
-The Unke are deep sea creatures that have lived for thousands of years. They once dominated the world, being on the top of the food chain. When the [Ice Age](https://github.com/matthewvroman/cfa355fa17/wiki/Ice-Age) froze the world, the Unke dove to the bottom of the oceans and went dormant to live through the cold that had permeated the waters. 
+The Unke are deep sea creatures that have lived for thousands of years. They once dominated the world, being on the top of the food chain. When the [Ice Age](https://github.com/matthewvroman/cfa355fa17/wiki/Ice-Age) froze the world, the Unke dove to the bottom of the oceans and went dormant to live through the cold that had permeated the waters. In their dormant state, the Unke can sustain their bodies almost infinitely. 
 
 The suspended state that the Unke were under could not be broken easily. It took the heat and shaking from an underwater volcano to wake the Unke from their dormancy and surface once again.
 
