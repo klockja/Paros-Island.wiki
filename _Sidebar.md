@@ -23,7 +23,7 @@
 [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke) <br>
 [T.E.S.O](https://github.com/matthewvroman/cfa355fa17/wiki/T.E.S.O) <br>
 [Corsair](https://github.com/matthewvroman/cfa355fa17/wiki/Corsair) <br>
-[I.C.G](https://github.com/matthewvroman/cfa355fa17/wiki/International-Coalition-of-Governments-(I.C.G)) <br>
+[ICG](https://github.com/matthewvroman/cfa355fa17/wiki/International-Coalition-of-Governments-(I.C.G)) <br>
 [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) <br>
 [Malum](https://github.com/matthewvroman/cfa355fa17/wiki/Malum) <br>
 
