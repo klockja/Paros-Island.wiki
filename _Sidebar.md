@@ -1,5 +1,8 @@
 # Characters
 [Rook Bellator](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) <br>
+[Memora Tenetelle](https://github.com/matthewvroman/cfa355fa17/wiki/Memora-Tenetelle) <br>
+[Otis Alcock](https://github.com/matthewvroman/cfa355fa17/wiki/Otis-Alcock) <br>
+
 # Game Story
 [Game Story](https://github.com/matthewvroman/cfa355fa17/wiki/Game-Story)
 # History
