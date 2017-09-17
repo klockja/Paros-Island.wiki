@@ -1,4 +1,4 @@
-The culture of the Republic of Unitatis resembles early 1900's Europe, specifically Venetian/Italian, English, and Irish.
+The culture of the [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) resembles early 1900's Europe, specifically Venetian/Italian, English, and Irish.
 
 Sailing and fishing is a big part of their culture.
 
