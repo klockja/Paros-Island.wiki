@@ -8,6 +8,6 @@ When Rook became 17 years old, he joined the armed forces of the ICG, while his 
 
 While Rook trained and fought in the armed forces, the ICG saw that he was a very talented soldier. In the year 133 A.A. the ICG selected Rook to become part of [TESO](https://github.com/matthewvroman/cfa355fa17/wiki/TESO), Tactical Elimination Special Operatives. Rook went on many missions as part of TESO, saving lives from Unke assaults, defending towns and cities, etc.
 
-One day Memora and her team presented their Unke research to the armed forces of the ICG, theorizing that they are ancient creatures that are now taking their back their breeding grounds. The island of Malum is also theorized to be one of these breeding grounds and it is advised to find the nest and destroy it.
+One day Memora and her team presented their Unke research to the armed forces of the ICG, theorizing that they are ancient creatures that are now taking back their breeding grounds. The island of Malum is also theorized to be one of these breeding grounds and it is advised to find the nest and destroy it.
 
 ![](http://www.tysto.com/articles06/pics/serenity-mal.jpg)
