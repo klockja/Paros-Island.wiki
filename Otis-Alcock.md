@@ -1,4 +1,6 @@
-A Mentor Character for [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator).
+[Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator)'s mentor and father figure.
+
+Otis is a 64 year old retired naval captain.
 
 Rook sees him as his father because his father died at a young age. He looked up to Otis and therefore volunteered to join the army because of him. He lives on his ship and is a rugged sea man.
 
