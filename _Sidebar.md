@@ -5,7 +5,7 @@
 # History
 [History](https://github.com/matthewvroman/cfa355fa17/wiki/History)
 # New World
-[A.A , B.A](https://github.com/matthewvroman/cfa355fa17/wiki/A.A , B.A) <br>
+[A.A , B.A](https://github.com/matthewvroman/cfa355fa17/wiki/A.A-,-B.A) <br>
 
 [Geography](https://github.com/matthewvroman/cfa355fa17/wiki/Geography) <br>
 
