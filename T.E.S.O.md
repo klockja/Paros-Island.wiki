@@ -1,1 +1,1 @@
-The Elite Special Operative 
+Tactical Elimination Special Operative (T.E.S.O)  
