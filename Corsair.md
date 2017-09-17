@@ -3,3 +3,5 @@ Before the Awakening, Corsair's were a major problem to the nations of the world
 
 ![](https://i.pinimg.com/736x/d9/9a/e3/d99ae3ec2745ffa9d4fd6ea447155595--uss-oklahoma-naval-history.jpg)
 
+![](https://i.pinimg.com/736x/7c/de/ee/7cdeee921a11f63b3b9bcea809cc55ff--black-sea-mens-clothing.jpg)
+
