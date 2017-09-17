@@ -1,1 +1,1 @@
-The the first invasion of the human world by the Unke
+The first invasion of the human world by the Unke, after The Awakening.
