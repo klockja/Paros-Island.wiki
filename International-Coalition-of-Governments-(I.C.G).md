@@ -1,0 +1,1 @@
+International Coalition of Governments are formed 1 month after the First Invasion.
