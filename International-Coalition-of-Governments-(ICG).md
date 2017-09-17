@@ -1,4 +1,4 @@
-International Coalition of Governments was formed 1 month after the [First Invasion](https://github.com/matthewvroman/cfa355fa17/wiki/The-First-Invasion). All of the governments of the world agreed to pull resources and have a unified front to fight against the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke). 
+International Coalition of Governments was formed 1 year after the [First Invasion](https://github.com/matthewvroman/cfa355fa17/wiki/The-First-Invasion). All of the governments of the world agreed to pull resources and have a unified front to fight against the [Unke](https://github.com/matthewvroman/cfa355fa17/wiki/Unke). 
 To help fortify the remaining islands of the Republic, the ICG have worked to build walls around the cities of each island. 
 
 The individual nations are still are self governed, however they have a combined military and economy. They recreated a calendar system representing [A.A./B.A.](https://github.com/matthewvroman/cfa355fa17/wiki/After-Awakening-(A.A)) (After Awakening/Before Awakening)
