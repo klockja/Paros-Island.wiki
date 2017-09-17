@@ -4,3 +4,5 @@ One of the 36 nations that form the [International Coalition of Governments (ICG
 
 The nation of united islands that [Rook](https://github.com/matthewvroman/cfa355fa17/wiki/Rook-Bellator) is from.
 
+![](https://twistedsifter.files.wordpress.com/2015/12/manarola-italy-by-fougerouse-arnaud.jpg)
+
