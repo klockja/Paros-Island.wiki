@@ -5,7 +5,7 @@ Boats are the main form of transportation. <br>
 
 ![](http://www.thisisredcar.co.uk/wp-content/uploads/1970/01/fishing-boat-1900.jpg)
 
-# Occupation
+# Occupations
 Most people are of the working class, fishermen being the most prominent profession. <br>
 
 ![](http://sciencenordic.com/sites/default/files/imagecache/620x/produktbilde_fisketorget_-01193h_l.jpg)
