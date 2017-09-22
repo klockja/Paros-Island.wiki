@@ -1,8 +1,8 @@
 Tactical Elimination Special Operatives (TESO)
 
-The TESO was created by the ICG in 4 A.A. to combat the Unke with a specially trained task force.
+TESO was created by the ICG in 4 A.A. to combat the Unke with a specially trained task force.
 
-The ICG only selects soldiers from the armed forces that prove to be talented individuals, soldiers that are mentally and physically above the average.
+The ICG only selects soldiers from the armed forces that prove to be talented individuals, soldiers that are mentally and physically above the average. They are trained to be effective in squads and alone. They are often sent on missions to rescue people and perform guerrilla attacks on Unke.
 
 The requirements to be TESO are:
 
