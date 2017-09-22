@@ -1,5 +1,6 @@
 # Technology
-Modern day in the [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) takes place on islands with technology of the 19th century. <br>
+Modern day in the [Republic of Unitatis](https://github.com/matthewvroman/cfa355fa17/wiki/Republic-of-Unitatis) takes place on islands with technology of the early 1900's. <br>
+
 Boats are the main form of transportation. <br>
 
 ![](http://www.thisisredcar.co.uk/wp-content/uploads/1970/01/fishing-boat-1900.jpg)
