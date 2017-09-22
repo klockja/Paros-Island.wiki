@@ -10,7 +10,7 @@ Most people are of the working class, fishermen being the most prominent profess
 
 ![](http://sciencenordic.com/sites/default/files/imagecache/620x/produktbilde_fisketorget_-01193h_l.jpg)
 
-# Way of Live
+# Way of Life
 People buy and sell goods at the fish markets.
 People live in small houses with multiple floors, often sharing buildings with other families.
 ![](http://1.bp.blogspot.com/-mIda2VXqats/VpBdemKzmTI/AAAAAAAAMpE/va_CaftUPqI/s640/Edwardian%2BMarkets%2B%25287%2529.jpg)
